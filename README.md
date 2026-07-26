@@ -163,9 +163,9 @@ Through this program, I aim to:
 
 ## Academic Information
 
-**Name:** Kakumanu VenkataSadwik
+**Name:** Nekkanti Hiranya
 
-**Degree:** B.Tech – Computer Science & Engineering
+**Degree:** M.Tech – Computer Science & Engineering
 
 **University:** Vignan University
 
